@@ -3,10 +3,10 @@
 Summary:	IPC::Signal - Utility functions dealing with signals
 Name:		perl-%{module}
 Version:	1.00
-Release:	18
+Release:	19
 License:	GPLv2 or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/~rosch/IPC-Signal/
+Url:		https://metacpan.org/dist/IPC-Signal
 Source0:	http://search.cpan.org/CPAN/authors/id/R/RO/ROSCH/%{module}-%{version}.tar.bz2
 BuildArch:	noarch
 BuildRequires:	make
